@@ -17,12 +17,41 @@
   <link rel="preload" href="fonts/pt-serif-cyrillic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="gallery.css"></head>
-<body class="b"><a class="skip" href="#gallery">К возможностям приложения</a><main><div class="intro" id="start"><nav class="wrap"><a class="brand" href="#start"><img src="img/android-icon.png" width="38" alt="">Ислам полный</a><a href="#gallery">Возможности</a><a href="#inside">Содержание</a><a href="#install">Установка</a><a href="#faq">Вопросы</a></nav>
-  <section class="wrap opening"><div class="copy"><div class="kicker">Для Android и Windows</div><h1>Ислам полный</h1><p>Уроки, аяты и хадисы в одном приложении.<br>Читайте и повторяйте без интернета.</p><div class="downloads">
+<body class="b"><a class="skip" href="#windows">К возможностям приложения</a><main><div class="intro" id="start"><nav class="wrap"><a class="brand" href="#start"><img src="img/android-icon.png" width="38" alt="">Ислам полный</a><a href="#windows">Windows</a><a href="#gallery">Android</a><a href="#inside">Содержание</a><a href="#install">Установка</a><a href="#faq">Вопросы</a></nav>
+  <section class="wrap opening"><div class="copy"><div class="kicker">Для Android и Windows</div><h1>Ислам полный</h1><p>Читайте уроки, аяты и хадисы без интернета на компьютере и телефоне.</p><div class="downloads">
         <div class="android"><a class="btn" href="/downloads/Islam-Polnyi-1.6.2.apk" download><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M1 18a11 11 0 0 1 5.3-9.2L4.4 5.5a.7.7 0 0 1 1.2-.7l2 3.4a12 12 0 0 1 8.8 0l2-3.4a.7.7 0 0 1 1.2.7l-1.9 3.3A11 11 0 0 1 23 18Z" fill-rule="evenodd"/><g fill="var(--button-bg)"><circle cx="7" cy="13.4" r="1.15"/><circle cx="17" cy="13.4" r="1.15"/></g></svg>Скачать для Android<svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><small>Android 8.0+ · APK · 18,4 МБ · v1.6.2</small></div>
         <div class="windows"><a class="btn" href="https://github.com/techpicto/burhanu-app/releases/download/v1.9.0/Burhanu-Setup-1.9.0.exe"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M2 3h9v9H2zm10 0h9v9h-9zM2 13h9v9H2zm10 0h9v9h-9z"/></svg>Скачать для Windows<svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><small>Windows 10 и 11 · EXE · 120 МБ · v1.9.0</small></div>
-      </div><div class="free">Бесплатно &nbsp; · &nbsp; Без рекламы &nbsp; · &nbsp; Без регистрации</div></div><div class="product"><div class="galaxy night"><div class="display"><img src="screens/night.png" alt="Ночной режим"></div></div><div class="galaxy search"><div class="display"><img src="screens/search.png" alt="Поиск"></div></div><div class="galaxy home"><div class="display"><img src="screens/home.png" alt="Главная"></div></div></div></section></div>
-  <section class="gallery wrap" id="gallery"><div class="kicker">Возможности Android</div><h2>Что умеет приложение</h2><div class="rail">
+      </div><div class="free">Бесплатно &nbsp; · &nbsp; Без рекламы &nbsp; · &nbsp; Без регистрации</div></div><div class="product">
+        <div class="laptop"><div class="screen"><img src="img/home-1240.webp" width="1240" height="780" alt="Ислам полный на компьютере с Windows" fetchpriority="high"></div></div>
+        <div class="galaxy home"><div class="display"><img src="screens/home.png" alt="Главная"></div></div></div></section></div>
+  <section class="pc band white" id="windows">
+  <div class="wrap desk">
+    <div class="choices">
+      <div class="kicker">Windows 10 и 11</div>
+      <h2>Книга на большом экране</h2>
+      <div class="views" role="group" aria-label="Экраны Windows">
+        <button data-view="home" aria-pressed="true"><strong>Содержание</strong><span>Выбирайте раздел в боковом меню или продолжайте с последнего урока.</span></button>
+        <button data-view="lesson" aria-pressed="false"><strong>Чтение</strong><span>Меняйте тему и настраивайте размеры русского и арабского текста отдельно.</span></button>
+        <button data-view="search" aria-pressed="false"><strong>Поиск</strong><span>Ищите по слову, номеру аята или хадиса. Например, «31:13» или «Бухари 2453».</span></button>
+      </div>
+    </div>
+    <div class="preview">
+      <button class="windowShot" aria-label="Увеличить экран Windows" aria-haspopup="dialog">
+        <span class="chrome"><img src="img/icon-32.png" alt="">Ислам полный<span aria-hidden="true">─　 □　 ×</span></span>
+        <img id="pcShot" src="img/home-1240.webp" srcset="img/home-1240.webp 1240w, img/home-2120.webp 2120w" sizes="(max-width:960px) 90vw, 780px" width="1240" height="780" alt="Главная страница приложения для Windows">
+      </button>
+      <div class="pcTools">
+        <div class="modes" role="group" aria-label="Тема чтения">
+          <button data-mode="light" aria-pressed="false">Светлая</button>
+          <button data-mode="sepia" aria-pressed="false">Сепия</button>
+          <button data-mode="dark" aria-pressed="false">Тёмная</button>
+        </div>
+        <button class="magnify" aria-label="Увеличить снимок"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M6 10h8M10 6v8"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+  <section class="gallery wrap" id="gallery"><div class="kicker">Android 8.0 и новее</div><h2>Приложение на телефоне</h2><div class="rail">
       <article><button aria-haspopup="dialog" data-key="read" aria-label="Увеличить экран — Чтение"><span class="galaxy read"><span class="display"><img src="screens/read.png" alt="Чтение"></span></span></button><h3>Чтение</h3><p>Меняйте размер шрифта и поля. Приложение запомнит урок, на котором вы остановились.</p></article>
       <article><button aria-haspopup="dialog" data-key="search" aria-label="Увеличить экран — Поиск"><span class="galaxy search"><span class="display"><img src="screens/search.png" alt="Поиск"></span></span></button><h3>Поиск</h3><p>Введите слово или фразу и выберите, где искать — в уроках, аятах или хадисах.</p></article>
       <article><button aria-haspopup="dialog" data-key="night" aria-label="Увеличить экран — Ночной режим"><span class="galaxy night"><span class="display"><img src="screens/night.png" alt="Ночной режим"></span></span></button><h3>Ночной режим</h3><p>Переключите тему одним нажатием. Тёмный фон подходит для чтения при слабом освещении.</p></article>
