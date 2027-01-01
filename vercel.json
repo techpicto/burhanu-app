@@ -41,7 +41,7 @@
       ]
     },
     {
-      "source": "/downloads/Islam-Polnyi-1.6.5.apk",
+      "source": "/downloads/Islam-Polnyi-1.7.0.apk",
       "headers": [
         {
           "key": "Content-Type",
@@ -49,7 +49,7 @@
         },
         {
           "key": "Content-Disposition",
-          "value": "attachment; filename=\"Islam-Polnyi-1.6.5.apk\""
+          "value": "attachment; filename=\"Islam-Polnyi-1.7.0.apk\""
         }
       ]
     },
