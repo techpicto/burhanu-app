@@ -154,3 +154,54 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(prefers-reduced-motion:reduce){.btn{transition:none}}
+
+/* Platform downloads */
+.downloads{display:flex;justify-content:center;gap:18px;text-align:center}
+.downloads>div{width:306px;max-width:100%}
+.downloads .windows{order:-1}
+.downloads .btn{width:100%;padding:0 16px;gap:10px;font-size:17px;--button-bg:var(--green)}
+.downloads .btn:hover{--button-bg:var(--deep)}
+.downloads .btn svg:last-child{width:18px;margin-left:auto}
+.downloads .btn svg:first-child{width:25px;height:25px}
+.downloads small{display:block;font-size:14px;margin-top:8px;color:var(--soft)}
+.end .downloads small{color:var(--on-green)}
+.end .downloads .btn{--button-bg:white}
+.end .downloads .btn:hover{--button-bg:var(--bg)}
+.help{display:inline-block;margin-top:15px;color:var(--green);font-size:15px;text-underline-offset:4px}
+.devices{width:min(1100px,91vw);margin:auto;position:relative}
+.devices .win{width:89%;margin:0}
+.handset{position:absolute;right:0;top:10%;width:23%;border:6px solid #182521;box-shadow:0 22px 40px -10px #0f302976,0 0 0 2px #89928e;border-radius:12% / 6%;z-index:2}
+.stage{margin-top:32px}
+.guide{margin:24px 0 0;padding:0;border:none}
+.guide input,.guide legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.guide label{display:inline-block;padding:10px 24px;border-radius:28px;background:var(--bg);color:var(--green);font-weight:600;cursor:pointer;margin-right:6px}
+.guide label:hover{box-shadow:inset 0 0 0 1px var(--green)}
+.guide input:focus-visible+label{outline:3px solid var(--gold);outline-offset:3px}
+.guide input:checked+label,.guide:not(:has(:checked)) label[for=w]{background:var(--green);color:white}
+.guide:not(:has(:checked)) .apk,#w:checked~.apk,#a:checked~.exe{display:none}
+.guide a,.prompt b{color:var(--green)}
+.guide .file img{border-radius:8px}
+.prompt{padding:18px 22px;background:white;border-radius:18px;text-align:left;font-weight:600;box-shadow:0 14px 30px -16px #0005}
+.prompt small,.prompt b{display:block;font-size:14px}
+.prompt small{font-weight:400;margin:4px 0 16px}
+.prompt b{text-align:right}
+@media(max-width:860px){
+  .devices .win{display:none}
+  .handset{position:relative;width:min(70vw,300px);margin:auto}
+  .stage{padding-bottom:0}
+  .downloads .windows{order:0}
+  .guide:not(:has(:checked)) label[for=w]{background:var(--bg);color:var(--green)}
+  .guide:not(:has(:checked)) label[for=a]{background:var(--green);color:white}
+  .guide:not(:has(:checked)) .apk{display:grid}
+  .guide:not(:has(:checked)) .exe{display:none}
+}
+@media(max-width:700px){
+  .downloads{flex-direction:column;align-items:center;gap:16px}
+  .downloads>div{width:min(100%,380px)}
+  .downloads .btn{min-height:54px}
+  .downloads small{margin-top:5px;font-size:13px}
+  .hero .lead{font-size:17px;margin:15px auto 21px}
+  .end{text-align:center}
+  .guide label{padding:10px 19px}
+}
+@media(max-width:355px){.downloads .btn{padding:0 10px;font-size:16px;gap:7px}.file{padding:12px}.hero h1{font-size:30px}}
