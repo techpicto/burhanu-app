@@ -81,13 +81,18 @@ dialog .galaxy{display:block}
 .b .product{width:103%;margin-left:3%;aspect-ratio:1.55}
 .b .product:before,.b .product:after{display:none}
 .b .product .home{width:25%;left:auto;top:auto;bottom:-4%;right:2%;z-index:2}
-.laptop{position:absolute;left:1%;width:86%;bottom:4%;filter:drop-shadow(0 26px 18px #021b1877)}
-.screen{border-radius:3% 3% 0 0/4.5% 4.5% 0 0;background:#101419;padding:2.4% 1.65% 3%;box-shadow:0 0 0 1px #b5c5c6,inset 0 0 0 2px #354047}
-.screen:before{content:'';position:absolute;top:1.1%;left:50%;width:0.9%;aspect-ratio:1;background:#425254;border-radius:100%}
-.screen img{width:100%;border-radius:3px}
-.laptop:before,.laptop:after{content:'';position:absolute;top:100%}
-.laptop:before{left:-7%;width:114%;height:4%;background:linear-gradient(180deg,#eff3f5,#8f9ea3 54%,#526369);border-radius:2px 2px 4% 4%/2px 2px 80% 80%}
-.laptop:after{left:41%;width:18%;height:1.6%;background:#7d8b8e;border-radius:0 0 10px 10px}
+.winDesktop{position:absolute;left:1%;width:86%;bottom:4%;container-type:inline-size;overflow:hidden;border-radius:2.2% / 3%;background:#eef5fc;color:#17283b;box-shadow:0 24px 44px -12px #001c1bd9,0 0 0 1px #ffffff90}
+.winTitle,.winTaskbar,.winSearch,.winActive{display:flex;align-items:center}
+.winTitle{height:5.5cqw;gap:1.3cqw;padding-left:1.8cqw;font:500 2cqw var(--ui);background:#eff5fb}
+.winTitle img{width:3cqw}
+.winTitle svg{width:23cqw;margin-left:auto}
+.winApp{width:100%;display:block}
+.winTaskbar{background:linear-gradient(115deg,#dbeaff,#f3f8ff 55%,#d1e6fa);height:7.3cqw;justify-content:center;gap:2.8cqw;border-top:1px solid #c8d6e5}
+.winTaskbar>svg,.winActive img{width:3.7cqw}
+.winSearch{background:#ffffffdb;gap:1.2cqw;border-radius:5cqw;width:21cqw;padding:0 1.4cqw;height:4.7cqw;font:400 2cqw var(--ui);box-shadow:0 0 0 .12cqw #c8d6e5}
+.winSearch svg{width:2.6cqw}
+.winActive{position:relative;padding:.9cqw;background:#ffffffb0;border-radius:1cqw}
+.winActive:after{content:'';position:absolute;bottom:0;left:30%;width:40%;height:.42cqw;border-radius:1cqw;background:#0078d7}
 .desk{display:grid;grid-template-columns:32% 1fr;gap:6%;align-items:center}
 .pc h2{margin:18px 0 28px}
 .pc button{cursor:pointer;font:inherit;color:inherit;background:transparent;text-align:left;border:0}
@@ -154,7 +159,7 @@ dialog.wide img{width:100%;border-radius:8px}
 @keyframes arrive{from{opacity:0;transform:translate(16px,24px) scale(.96)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:no-preference){
  .copy{animation:rise .65s ease-out both}
- .laptop{animation:rise .8s .09s cubic-bezier(.15,.7,.25,1) both}
+ .winDesktop{animation:rise .8s .09s cubic-bezier(.15,.7,.25,1) both}
  .product .home{animation:arrive .85s .23s cubic-bezier(.15,.7,.25,1) both}
  dialog[open]{animation:rise .25s ease-out}
  .btn,.rail .galaxy,.pcTools button{transition:transform .24s ease,background-color .24s ease}
