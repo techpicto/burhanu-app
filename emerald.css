@@ -54,3 +54,4 @@
  .d1:after{height:17%}
 }
 @media(max-width:350px){.get svg:last-child{display:none}.mast{gap:8px}}
+.pair .computer img,#pcShot[src*="home-"],#big img[src*="home-"]{width:100%;height:auto;aspect-ratio:1.76;object-fit:cover;object-position:top}

@@ -1,9 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": null,
+  "buildCommand": "node build.mjs",
   "installCommand": null,
-  "outputDirectory": ".",
+  "outputDirectory": "dist",
   "headers": [
     {
       "source": "/(.*)",
@@ -50,6 +50,19 @@
         {
           "key": "Content-Disposition",
           "value": "attachment; filename=\"Islam-Polnyi-1.6.2.apk\""
+        }
+      ]
+    },
+    {
+      "source": "/downloads/Burhanu-Setup-1.9.0.exe",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/octet-stream"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Burhanu-Setup-1.9.0.exe\""
         }
       ]
     }
